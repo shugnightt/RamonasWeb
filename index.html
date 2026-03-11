@@ -1,16 +1,190 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ramonas'ex</title>
 
     <!-- Поменять логотип иконки сайта на котика? -->
-    <link rel="icon" href="assets/icons/logo.png" type="image/x-icon" />
-
-    <link href="/src/style.css" rel="stylesheet" />
+    <link rel="icon" href="/assets/icons/logo.png" type="image/png" />
   </head>
-  <body>
-    
+  <body class="bg-black text-white">
+    <header class="h-24 bg-black fixed inset-x-0 z-50">
+      <!-- Header wrapper -->
+      <div class="wrapper max-w-7xl mx-auto">
+        <!-- Header container -->
+        <div class="h-24 px-6 flex justify-between items-center">
+          <!-- Header logo -->
+          <a href="/" aria-label="На главную">
+            <img
+              class="h-24 object-contain"
+              src="/assets/images/logo.png"
+              alt="Ramonas'ex logo"
+            />
+          </a>
+
+          <!-- Header navigation desctop -->
+          <nav aria-label="Primary" class="max-md:hidden">
+            <ul class="flex justify-center items-center gap-8">
+              <li class="transition-all duration-100 hover:scale-110">
+                <a
+                  class="text-base lg:text-xl font-semibold text-pink-500 hover:text-pink-600"
+                  href="#"
+                  >Портфолио</a
+                >
+              </li>
+              <li class="transition-all duration-100 hover:scale-110">
+                <a
+                  class="text-base lg:text-xl font-semibold text-pink-500 hover:text-pink-600"
+                  href="#"
+                  >Контакты</a
+                >
+              </li>
+              <li class="transition-all duration-100 hover:scale-110">
+                <a
+                  class="text-base lg:text-xl font-semibold text-pink-500 hover:text-pink-600"
+                  href="#"
+                  >Услуги</a
+                >
+              </li>
+              <li class="transition-all duration-100 hover:scale-110">
+                <a
+                  class="text-base lg:text-xl font-semibold text-pink-500 hover:text-pink-600"
+                  href="#"
+                  >Модели</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Header navigation mobile -->
+          <div
+            id="mobile-menu"
+            class="navigation md:hidden fixed top-24 bottom-0 inset-x-0 z-40"
+          >
+            <nav aria-label="Mobile">
+              <ul class="pt-24 flex flex-col justify-evenly items-center gap-8">
+                <li class="transition-all duration-100 hover:scale-110">
+                  <a
+                    class="text-xl font-semibold text-pink-500 hover:text-pink-600"
+                    href="#"
+                    >Услуги</a
+                  >
+                </li>
+                <li class="transition-all duration-100 hover:scale-110">
+                  <a
+                    class="text-xl font-semibold text-pink-500 hover:text-pink-600"
+                    href="#"
+                    >Модели</a
+                  >
+                </li>
+                <li class="transition-all duration-100 hover:scale-110">
+                  <a
+                    class="text-xl font-semibold text-pink-500 hover:text-pink-600"
+                    href="#"
+                    >Контакты</a
+                  >
+                </li>
+                <li class="transition-all duration-100 hover:scale-110">
+                  <a
+                    class="text-xl font-semibold text-pink-500 hover:text-pink-600"
+                    href="#"
+                    >Портфолио</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#contacts"
+                    class="px-4 py-2 lg:p-4 rounded-full bg-pink-500 hover:bg-pink-600 transition-all hover:scale-105 hover:shadow-[0_0px_20px_rgba(246,51,154,0.5)]"
+                  >
+                    Связаться с нами
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+
+          <div class="max-md:hidden">
+            <a
+              href="#contacts"
+              class="px-4 py-2 lg:p-4 rounded-full bg-pink-500 hover:bg-pink-600 transition-all hover:scale-105 hover:shadow-[0_0px_20px_rgba(246,51,154,0.5)]"
+            >
+              Связаться с нами
+            </a>
+          </div>
+
+          <button
+            type="button"
+            class="nav-button md:hidden mx-8 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-500 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Открыть меню"
+          >
+            <span
+              class="bar1 block h-0.5 w-8 rounded-full bg-white my-2"
+            ></span>
+            <span
+              class="bar2 block h-0.5 w-8 rounded-full bg-white my-2"
+            ></span>
+            <span
+              class="bar3 block h-0.5 w-8 rounded-full bg-white my-2"
+            ></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="pt-24">
+      <div>
+        <section class="">
+          <div
+            class="min-h-dvh h-[calc(120vh-96px)] flex flex-col items-center justify-center gap-5"
+          >
+            <h1 class="text-6xl">Asus</h1>
+            <p class="text-2xl">In search of incredible</p>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script>
+      const burger = document.querySelector(".nav-button");
+      const menu = document.querySelector(".navigation");
+
+      if (burger && menu) {
+        const openMenu = () => {
+          burger.classList.add("change");
+          menu.classList.add("is-open");
+          document.body.classList.add("overflow-hidden");
+          burger.setAttribute("aria-expanded", "true");
+          burger.setAttribute("aria-label", "Закрыть меню");
+        };
+
+        const closeMenu = () => {
+          burger.classList.remove("change");
+          menu.classList.remove("is-open");
+          document.body.classList.remove("overflow-hidden");
+          burger.setAttribute("aria-expanded", "false");
+          burger.setAttribute("aria-label", "Открыть меню");
+        };
+
+        const isOpen = () => menu.classList.contains("is-open");
+        const toggleMenu = () => (isOpen() ? closeMenu() : openMenu());
+
+        burger.addEventListener("click", toggleMenu);
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && isOpen()) closeMenu();
+        });
+
+        menu.addEventListener("click", (e) => {
+          if (e.target.closest("a, button")) closeMenu();
+        });
+
+        const mq = window.matchMedia("(min-width: 768px)");
+        mq.addEventListener("change", (e) => {
+          if (e.matches && isOpen()) closeMenu();
+        });
+      }
+    </script>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
