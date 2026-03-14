@@ -57,11 +57,13 @@
             id="mobile-menu"
             class="navigation md:hidden fixed top-24 bottom-0 inset-x-0 z-40"
           >
-            <nav aria-label="Mobile">
-              <ul class="pt-24 flex flex-col justify-evenly items-center gap-8">
+            <nav class="h-full" aria-label="Mobile">
+              <ul
+                class="h-full flex flex-col justify-center items-center gap-12"
+              >
                 <li class="transition-all duration-100 hover:scale-110">
                   <a
-                    class="text-xl font-semibold text-pink-500 hover:text-pink-600"
+                    class="text-3xl font-semibold text-pink-500 hover:text-pink-600"
                     href="#"
                   >
                     Модели
@@ -69,7 +71,7 @@
                 </li>
                 <li class="transition-all duration-100 hover:scale-110">
                   <a
-                    class="text-xl font-semibold text-pink-500 hover:text-pink-600"
+                    class="text-3xl font-semibold text-pink-500 hover:text-pink-600"
                     href="#contacts"
                   >
                     Контакты
@@ -77,7 +79,7 @@
                 </li>
                 <li class="transition-all duration-100 hover:scale-110">
                   <a
-                    class="text-xl font-semibold text-pink-500 hover:text-pink-600"
+                    class="text-3xl font-semibold text-pink-500 hover:text-pink-600"
                     href="#portfolio"
                   >
                     Портфолио
@@ -86,7 +88,7 @@
                 <li>
                   <a
                     href="#contacts"
-                    class="px-4 py-2 lg:p-4 rounded-full bg-pink-500 hover:bg-pink-600 transition-all hover:scale-105 hover:shadow-[0_0px_20px_rgba(246,51,154,0.5)]"
+                    class="text-3xl px-4 py-2 lg:p-4 rounded-full bg-pink-500 hover:bg-pink-600 transition-all hover:scale-105 hover:shadow-[0_0px_20px_rgba(246,51,154,0.5)]"
                   >
                     Связаться с нами
                   </a>
@@ -151,6 +153,8 @@
               <div class="swiper-wrapper h-full">
                 <div class="swiper-slide h-full">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     class="block w-full h-full object-cover object-top brightness-50"
                     src="/assets/images/hero/photo1.jpg"
                     alt="model-1"
@@ -158,6 +162,8 @@
                 </div>
                 <div class="swiper-slide h-full">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     class="block w-full h-full object-cover object-top brightness-50"
                     src="/assets/images/hero/photo2.jpg"
                     alt="model-2"
@@ -165,6 +171,8 @@
                 </div>
                 <div class="swiper-slide h-full">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     class="block w-full h-full object-cover object-top brightness-50"
                     src="/assets/images/hero/photo3.jpg"
                     alt="model-3"
@@ -172,6 +180,8 @@
                 </div>
                 <div class="swiper-slide h-full">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     class="block w-full h-full object-cover object-top brightness-50"
                     src="/assets/images/hero/photo4.jpg"
                     alt="model-4"
@@ -179,6 +189,8 @@
                 </div>
                 <div class="swiper-slide h-full">
                   <img
+                    loading="lazy"
+                    decoding="async"
                     class="block w-full h-full object-cover object-top brightness-50"
                     src="/assets/images/hero/photo5.jpg"
                     alt="model-5"
@@ -222,8 +234,575 @@
           </div>
         </section>
       </div>
-    </main>
+      <div class="portfolio-wrapper mt-4">
+        <!-- Portfolio -->
+        <section id="portfolio" class="scroll-mt-24 py-16 sm:py-20">
+          <div class="section-header flex justify-center items-center">
+            <h2 class="text-2xl">Наши работы</h2>
+          </div>
+          <div
+            class="gallery-wrapper grid grid-cols-1 gap-4 px-4 py-4 min-[550px]:grid-cols-2 sm:px-6 md:gap-6 min-[860px]:grid-cols-3 lg:px-8"
+          >
+            <div
+              class="gallery group relative aspect-[4/5] overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]"
+            >
+              <div class="swiper portfolio-swiper h-full">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper h-full">
+                  <!-- Slides -->
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery1/photo_1_2026-03-12_20-12-36.jpg"
+                      alt="gallery-1-1"
+                    />
+                  </div>
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery1/photo_2_2026-03-12_20-12-36.jpg"
+                      alt="gallery-1-2"
+                    />
+                  </div>
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
 
+                <!-- If we need navigation buttons -->
+                <button
+                  type="button"
+                  class="portfolio-button-prev portfolio-nav"
+                  aria-label="Предыдущий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M15 18l-6-6 6-6" />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  class="portfolio-button-next portfolio-nav"
+                  aria-label="Следующий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div
+              class="gallery group relative aspect-[4/5] overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]"
+            >
+              <div class="swiper portfolio-swiper h-full">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper h-full">
+                  <!-- Slides -->
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery2/photo_1_2026-03-12_20-27-25.jpg"
+                      alt="gallery-2-1"
+                    />
+                  </div>
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery2/photo_2_2026-03-12_20-27-25.jpg"
+                      alt="gallery-2-2"
+                    />
+                  </div>
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <button
+                  type="button"
+                  class="portfolio-button-prev portfolio-nav"
+                  aria-label="Предыдущий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M15 18l-6-6 6-6" />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  class="portfolio-button-next portfolio-nav"
+                  aria-label="Следующий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div
+              class="gallery group relative aspect-[4/5] overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]"
+            >
+              <div class="swiper portfolio-swiper h-full">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper h-full">
+                  <!-- Slides -->
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery3/photo_1_2026-03-12_20-27-51.jpg"
+                      alt="gallery-3-1"
+                    />
+                  </div>
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery3/photo_2_2026-03-12_20-27-51.jpg"
+                      alt="gallery-3-2"
+                    />
+                  </div>
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <button
+                  type="button"
+                  class="portfolio-button-prev portfolio-nav"
+                  aria-label="Предыдущий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M15 18l-6-6 6-6" />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  class="portfolio-button-next portfolio-nav"
+                  aria-label="Следующий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div
+              class="gallery group relative aspect-[4/5] overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]"
+            >
+              <div class="swiper portfolio-swiper h-full">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper h-full">
+                  <!-- Slides -->
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery4/photo_1_2026-03-12_20-28-15.jpg"
+                      alt="gallery-4-1"
+                    />
+                  </div>
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery4/photo_2_2026-03-12_20-28-15.jpg"
+                      alt="gallery-4-2"
+                    />
+                  </div>
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <button
+                  type="button"
+                  class="portfolio-button-prev portfolio-nav"
+                  aria-label="Предыдущий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M15 18l-6-6 6-6" />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  class="portfolio-button-next portfolio-nav"
+                  aria-label="Следующий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div
+              class="gallery group relative aspect-[4/5] overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]"
+            >
+              <div class="swiper portfolio-swiper h-full">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper h-full">
+                  <!-- Slides -->
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery5/photo_1_2026-03-12_20-28-37.jpg"
+                      alt="gallery-5-1"
+                    />
+                  </div>
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery5/photo_2_2026-03-12_20-28-37.jpg"
+                      alt="gallery-5-2"
+                    />
+                  </div>
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery5/photo_3_2026-03-12_20-28-37.jpg"
+                      alt="gallery-5-3"
+                    />
+                  </div>
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery5/photo_4_2026-03-12_20-28-37.jpg"
+                      alt="gallery-5-4"
+                    />
+                  </div>
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <button
+                  type="button"
+                  class="portfolio-button-prev portfolio-nav"
+                  aria-label="Предыдущий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M15 18l-6-6 6-6" />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  class="portfolio-button-next portfolio-nav"
+                  aria-label="Следующий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div
+              class="gallery group relative aspect-[4/5] overflow-hidden rounded-xl border border-white/10 bg-white/[0.02]"
+            >
+              <div class="swiper portfolio-swiper h-full">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper h-full">
+                  <!-- Slides -->
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery6/photo_1_2026-03-12_20-30-25.jpg"
+                      alt="gallery-6-1"
+                    />
+                  </div>
+                  <div class="swiper-slide h-full">
+                    <img
+                      loading="lazy"
+                      decoding="async"
+                      class="block h-full w-full object-cover transition-transform duration-300 ease-in-out hover:scale-105 object-top"
+                      src="/assets/images/gallery6/photo_2_2026-03-12_20-30-25.jpg"
+                      alt="gallery-6-2"
+                    />
+                  </div>
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+
+                <!-- If we need navigation buttons -->
+                <button
+                  type="button"
+                  class="portfolio-button-prev portfolio-nav"
+                  aria-label="Предыдущий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M15 18l-6-6 6-6" />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  class="portfolio-button-next portfolio-nav"
+                  aria-label="Следующий слайд"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="contact-us-wrapper">
+        <section
+          id="contacts"
+          class="scroll-m-24 lg:min-h-screen lg:flex lg:items-center lg:justify-center"
+        >
+          <div
+            class="contact-us-container max-[670px]:max-w-[550px] max-w-7xl p-5 sm:p-7 md:p-9 lg:p-11 m-auto"
+          >
+            <div
+              class="contact-us-form-container w-full h-full grid grid-cols-1 min-[670px]:grid-cols-2 gap-x-5"
+            >
+              <div
+                class="form-info w-full flex flex-col justify-center items-center gap-6 lg:gap-10 p-6 md:p-10"
+              >
+                <div
+                  class="text-4xl flex flex-col gap-y-2 min-[670px]:gap-y-6 justify-center items-center"
+                >
+                  <h2
+                    class="max-[336px]:text-2xl text-3xl min-[850px]:text-4xl"
+                  >
+                    Свяжитесь с нами
+                  </h2>
+                  <h3
+                    class="text-sm max-w-[325px] md:max-w-[400px] min-[850px]:text-base min-[950px]:text-xl max-w-100 text-center"
+                  >
+                    Учтем каждое ваше пожелание, проконсультируем по всем
+                    вопросам
+                  </h3>
+                </div>
+                <div
+                  class="w-full h-full max-w-96 flex justify-center items-center"
+                >
+                  <img
+                    class="w-full h-auto object-contain"
+                    src="/assets/images/mascot.png"
+                    alt="brand-mascot"
+                  />
+                </div>
+              </div>
+              <div
+                class="contact-us-form h-full w-full p-6 flex justify-center items-center"
+              >
+                <form
+                  action="#"
+                  method="POST"
+                  autocomplete="on"
+                  class="flex flex-col space-y-5 w-full"
+                >
+                  <!-- Сетка для имен (2 колонки на десктопе, 1 на мобилке) -->
+                  <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-sm">
+                    <div class="flex flex-col text-sm lg:text-base">
+                      <label
+                        for="first-name"
+                        class="text-[#b8a599] text-sm mb-1"
+                        >Имя &#42;</label
+                      >
+                      <input
+                        type="text"
+                        id="first-name"
+                        name="first-name"
+                        autocomplete="given-name"
+                        required
+                        class="h-10 lg:h-12 border focus:bg-black rounded-md border-[#b8a599] bg-transparent p-2 outline-none focus:border-[#ee0053] transition-colors"
+                      />
+                    </div>
+                    <div class="flex flex-col text-sm lg:text-base">
+                      <label for="last-name" class="text-[#b8a599] text-sm mb-1"
+                        >Фамилия &#42;</label
+                      >
+                      <input
+                        type="text"
+                        id="last-name"
+                        name="last-name"
+                        autocomplete="family-name"
+                        required
+                        class="h-10 lg:h-12 border focus:bg-black rounded-md border-[#b8a599] bg-transparent p-2 outline-none focus:border-[#ee0053] transition-colors"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Email field -->
+                  <div class="flex flex-col text-sm lg:text-base">
+                    <label for="email" class="text-[#b8a599] text-sm mb-1"
+                      >Email &#42;</label
+                    >
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      autocomplete="email"
+                      required
+                      class="h-10 lg:h-12 border focus:bg-black rounded-md border-[#b8a599] bg-transparent p-2 outline-none focus:border-[#ee0053] transition-colors"
+                    />
+                  </div>
+
+                  <!-- Поле Message -->
+                  <div class="flex flex-col text-sm lg:text-base">
+                    <label for="message" class="text-[#b8a599] text-sm mb-1"
+                      >Текст</label
+                    >
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="5"
+                      autocomplete="off"
+                      class="border text-sm rounded-md border-[#b8a599] bg-transparent p-2 outline-none focus:border-[#ee0053] transition-colors resize-none"
+                    ></textarea>
+                  </div>
+
+                  <!-- Кнопка отправки -->
+                  <div class="flex justify-center pt-2">
+                    <button
+                      type="submit"
+                      class="bg-[#60005a] rounded-md text-white px-12 py-3 text-sm font-medium cursor-pointer hover:bg-[#c23d60] transition-all hover:scale-105 hover:shadow-[0_0px_20px_rgba(246,51,154,0.5)] uppercase tracking-wider"
+                    >
+                      Отправить
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
     <script>
       const burger = document.querySelector(".nav-button");
       const menu = document.querySelector(".navigation");

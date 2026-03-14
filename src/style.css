@@ -47,3 +47,121 @@
     pointer-events: auto;
 }
 
+
+.portfolio-swiper .swiper-pagination {
+  bottom: 12px !important;
+}
+
+.portfolio-swiper .swiper-pagination-bullet {
+  width: 6px;
+  height: 6px;
+  margin: 0 4px !important;
+  background: rgba(255, 255, 255, 0.55);
+  opacity: 1;
+}
+
+.portfolio-swiper .swiper-pagination-bullet-active {
+  background: rgba(255, 255, 255, 1);
+}
+
+.portfolio-swiper .swiper-pagination-lock {
+  display: none;
+}
+
+.portfolio-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 20;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  transform: translateY(-50%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+  background: rgba(10, 10, 10, 0.22);
+  color: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  opacity: 0;
+  transition:
+    opacity 0.22s ease,
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    color 0.22s ease,
+    transform 0.22s ease;
+}
+
+.portfolio-button-prev {
+  left: 12px;
+}
+
+.portfolio-button-next {
+  right: 12px;
+}
+
+.portfolio-nav svg {
+  width: 16px;
+  height: 16px;
+}
+
+.portfolio-nav::after {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .portfolio-nav {
+    display: inline-flex;
+  }
+
+  .gallery:hover .portfolio-nav,
+  .gallery:focus-within .portfolio-nav {
+    opacity: 1;
+  }
+
+  .portfolio-nav:hover {
+    background: rgba(10, 10, 10, 0.34);
+    border-color: rgba(255, 255, 255, 0.22);
+    color: rgba(255, 255, 255, 0.96);
+  }
+
+  .portfolio-button-prev:hover {
+    transform: translateY(-50%) translateX(-1px);
+  }
+
+  .portfolio-button-next:hover {
+    transform: translateY(-50%) translateX(1px);
+  }
+}
+
+
+.contact-us-wrapper {
+  color-scheme: dark;
+}
+
+.contact-us-wrapper input,
+.contact-us-wrapper textarea,
+.contact-us-wrapper button {
+  font: inherit;
+}
+
+.contact-us-wrapper input:-webkit-autofill,
+.contact-us-wrapper input:-webkit-autofill:hover,
+.contact-us-wrapper input:-webkit-autofill:focus,
+.contact-us-wrapper textarea:-webkit-autofill,
+.contact-us-wrapper textarea:-webkit-autofill:hover,
+.contact-us-wrapper textarea:-webkit-autofill:focus {
+  -webkit-text-fill-color: #ffffff;
+  caret-color: #ffffff;
+  -webkit-box-shadow: 0 0 0 1000px #000 inset;
+  box-shadow: 0 0 0 1000px #000 inset;
+  border: 1px solid #b8a599;
+  transition: background-color 9999s ease-out 0s;
+}
+
+.contact-us-wrapper input:autofill,
+.contact-us-wrapper textarea:autofill {
+  -webkit-text-fill-color: #ffffff;
+  caret-color: #ffffff;
+}
