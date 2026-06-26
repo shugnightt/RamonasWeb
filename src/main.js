@@ -38,6 +38,45 @@ if (heroSliderElement) {
   });
 }
 
+const bookingForm = document.querySelector("#booking-form");
+
+if (bookingForm) {
+  const status = bookingForm.querySelector(".form-status");
+  const submitButton = bookingForm.querySelector("button[type='submit']");
+
+  const setStatus = (message, ok) => {
+    if (!status) return;
+    status.textContent = message;
+    status.classList.remove("hidden");
+    status.style.color = ok ? "#7CFFB2" : "#ff7a90";
+  };
+
+  bookingForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    if (submitButton) submitButton.disabled = true;
+    setStatus("Отправляем…", true);
+
+    try {
+      await fetch(bookingForm.dataset.formAction, {
+        method: "POST",
+        mode: "no-cors",
+        body: new URLSearchParams(new FormData(bookingForm)),
+      });
+
+      bookingForm.reset();
+      setStatus("Спасибо! Заявка отправлена, мы свяжемся с вами.", true);
+    } catch (error) {
+      setStatus(
+        "Не удалось отправить. Попробуйте ещё раз или напишите нам в Telegram.",
+        false
+      );
+    } finally {
+      if (submitButton) submitButton.disabled = false;
+    }
+  });
+}
+
 const portfolioSliders = document.querySelectorAll(".portfolio-swiper");
 
 portfolioSliders.forEach((slider) => {
